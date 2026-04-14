@@ -1,5 +1,5 @@
 /*
-cron "40 23 * * *" ql_sign.js, tag=TG签到
+cron "40 23 * * *" TG签到, tag=TG签到
 */
 const { execFileSync } = require('child_process');
 const fs = require('fs');
